@@ -3,7 +3,7 @@ issuer: Naím
 fields:
   date:
     parser: regex
-    regex: '(?i)\b(\d{1,2}[/-]\d{1,2}[/-]\d{4}|\d{1,2}[ \t]+(?:de[ \t]+)?[a-z]+[ \t]+(?:(?:de|del)[ \t]+)?\d{4})\b'
+    regex: '(?i)\b(\d{1,2}[/\-\.]\d{1,2}[/\-\.]\d{2,4}|\d{1,2}[ \t]+(?:de[ \t]+)?[a-z]+[ \t]+(?:(?:de|del)[ \t]+)?\d{4})\b'
 
   invoice_number:
     parser: regex
@@ -11,12 +11,12 @@ fields:
   
   amount:
     parser: regex
-    regex: '(?im)^.*\bTOTAL\b\s+[A-Za-z\s]*?([\d.,]+)\s*(?:EUR|\€|USD|\$)*\s*$'
+    regex: '(?im)^.*Total[A-Za-z\s\W]*?(-?[\d.,]+)\s*(?:EUR|\€|USD|\$)*\s*$'
     type: float
   
   tipo_documento:
     parser: regex
-    regex: '(?i)\b(factura|albarán)\b'
+    regex: '(?i)\b(factura|albarán|invoice|abono)\b'
 
   proveedor:
     parser: regex
@@ -26,8 +26,23 @@ fields:
     parser: regex
     regex: '(?i)\b([A-Z][0-9]{8})\b'
 
+  base:
+    parser: regex
+    regex: '(?im)^.*(?:Base|Subtotal|B\.I\.)[A-Za-z\s\W]*?(-?[\d.,]+)\s*(?:EUR|\€|USD|\$)*\s*$'
+    type: float
+
+  tipo_iva:
+    parser: regex
+    regex: '(?i)\b(?:IVA|VAT).*?([\d.,]+)\s*'
+    type: float
+
+  cuota_iva:
+    parser: regex
+    regex: '(?im)\b(?:IVA|VAT).*?(-?[\d.,]+)\s*$'
+    type: float
+
 keywords:
-  - '(?i)FACTURA'
+  - '(?im)(factura|albaran|invoice|abono)'
 
 options:
   decimal_separator: ","
