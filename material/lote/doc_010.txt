@@ -1,0 +1,13 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0579/26  5 de enero de 2026
+FACTURA
+Oficina Farmaceutica Ejemplo C
+B90985771
+= = = = = = = = = = = =
+Gel hidroalcoholico 1L               3 x     73,93       221,79
+Etiquetas adhesivas                  3 x    123,47       370,41
+= = = = = = = = = = = =
+B.I. 592,20
+IVA 4% 23,69
+TOTAL 615,89

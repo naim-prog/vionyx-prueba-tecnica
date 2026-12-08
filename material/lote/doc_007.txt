@@ -1,0 +1,15 @@
+Distribuciones Valdes S.A.
+C/ Ficticia 51, Zaragoza
+VAT/CIF B22733364
+
+Invoice No. FRA 0649/26  Date 21 de marzo de 2026
+Bill to: Farmacia Ficticia Los Almendros (B13483722)
+
+Guantes nitrilo caja 100             3 x     73,58       220,74
+Alcohol 96 1L                        2 x    127,08       254,16
+Suero fisiologico 500ml              3 x     12,97        38,91
+Paracetamol 1g caja 40               6 x     95,47       572,82
+Transporte urgente                  12 x    112,89     1.3S4,68
+Subtotal 2.441,31
+VAT 21%  512,68
+Total 2.953,99 EUR

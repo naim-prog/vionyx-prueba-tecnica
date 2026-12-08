@@ -1,0 +1,16 @@
+TOTAL: 138,06
+Base imponible: 114,10
+IVA al 21 por ciento: 23,96
+
+FACTURA
+F-2026-0180
+Fecha: 09.01.26
+TRANSPORTES LEDESMA S.A.
+CIF B94499472
+C/ Ficticia 16, Zaragoza
+
+Facturado a: Oficina Farmaceutica Ejemplo C.B.
+CIF: B90985771
+
+Material de oficina                  1 x     48,02        48,02
+Alcohol 96 1L                        1 x     66,08        66,08

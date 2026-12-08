@@ -1,0 +1,15 @@
+PAPELERIA OROZCO S.L.
+C/ Ficticia 54, Bilbao
+
+CIF: B83191593
+FACTURA
+Numero: F-2026-0063    Fecha: 07-09-2026
+
+Cliente: Farmacia Ficticia Los Almendros
+CIF cliente: B13483722
+------------------------------------------------------------
+Transporte urgente                  12 x     59,74       716,88
+------------------------------------------------------------
+BASE IMPONIBLE 716,88
+IVA 21% s/716,88  ......  150,54
+TOTAL FACTURA 867,42 EUR

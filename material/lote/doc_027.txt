@@ -1,0 +1,12 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0850/26  19 de abril de 2026
+FACTURA
+Oficina Farmaceutica Ejemplo C
+B90985771
+= = = = = = = = = = = =
+Material de oficina                  8 x     17,20       137,60
+= = = = = = = = = = = =
+B.I. 137,60
+IVA 4% 5,50
+TOTAL 143,10

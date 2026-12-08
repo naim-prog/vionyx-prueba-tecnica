@@ -1,0 +1,16 @@
+PAPELERIA OROZCO S.L.
+C/ Ficticia 6, Bilbao
+
+CIF: B83191593
+FACTURA
+Numero: F-2026-0302    Fecha: 10-04-2026
+
+Cliente: Farmacia Ficticia Los Almendros
+CIF cliente: B13483722
+------------------------------------------------------------
+Tensiometro brazo                    6 x    139,73       838,38
+Gasas esteriles 10x10                3 x     46,38       139,14
+------------------------------------------------------------
+BASE IMPONIBLE 977,52
+IVA 21% s/977,52  ......  205,28
+TOTAL FACTURA 12B2,80 EUR

@@ -1,0 +1,15 @@
+FACTURA n. A-39992
+Fecha de emision: 20 de febrero de 2026
+Limpiezas Pontevedra S.A.
+NIF A36982296
+C/ Ficticia 71, Valencia
+
+Destinatario: Farmacia Ficticia Los Almendros - NIF B13483722
+
+Paracetamol 1g caja 40              10 x     S6,33       563,30
+Suero fisiologico 500ml             12 x    130,16     1.561,92
+Licencia software anual             11 x    1l6,97     1.286,67
+
+Total base: 3.411,89
+Cuota IVA (21%): 716,50
+TOTAL A PAGAR: 4.128,39

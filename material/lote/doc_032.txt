@@ -1,0 +1,16 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0351/26  16 de julio de 2026
+FACTURA
+Oficina Farmaceutica Ejemplo C
+B90985771
+= = = = = = = = = = = =
+Gasas esteriles 10x10                3 x    123,04       369,12
+Toner negro                          3 x     72,56       217,68
+Transporte urgente                  10 x     51,23       512,30
+Gel hidroalcoholico 1L              10 x      8,96        89,60
+Guantes nitrilo caja 100             1 x     97,31        97,31
+= = = = = = = = = = = =
+B.I. 1286,01
+IVA 4% 51,44
+TOTAL 1337,45

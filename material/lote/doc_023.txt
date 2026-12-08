@@ -1,0 +1,17 @@
+TOTAL: 567,71
+Base imponible: 469,18
+IVA al 21 por ciento: 98,53
+
+FACTURA
+A-13465
+Fecha: 03-11-2026
+GRUPO ZUBIRI S.A.
+CIF B04353140
+C/ Ficticia 88, Valencia
+
+Facturado a: Oficina Farmaceutica Ejemplo C.B.
+CIF: B90985771
+
+Gel hidroalcoholico 1L               3 x     20,71        62,13
+Limpieza local                       3 x     80,67       242,01
+Gasas esteriles 10x10                2 x     82,52       165,04

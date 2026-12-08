@@ -1,0 +1,12 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0182/26  3 de febrero de 2026
+FACTURA
+Oficina Farmaceutica Ejemplo C
+B90985771
+= = = = = = = = = = = =
+Limpieza local                       8 x     14,94       119,52
+= = = = = = = = = = = =
+B.I. 119,52
+IVA 21% 25,10
+TOTAL 144,62

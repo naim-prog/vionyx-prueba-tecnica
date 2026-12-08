@@ -1,0 +1,13 @@
+doc_id,fila,tipo_documento,proveedor,cif,numero,fecha,base,tipo_iva,cuota_iva,total,moneda
+doc_001,1,factura,Industrias Cervantes S.A.,B21643010,FRA 0831/26,2026-07-16,1896.43,21,398.25,2304.68,EUR
+doc_002,1,factura,Limpiezas Pontevedra S.L.U.,B86170966,2026/00356,2026-07-24,2454.57,21,515.46,2970.03,EUR
+doc_003,1,factura,Comercial Pontevedra S.A.,B97702229,2026/07132,2026-07-08,950.86,mixto,147.78,1098.64,EUR
+doc_004,1,abono,Distribuciones Valdes S.A.,B22733364,FRA 0130/26,2026-11-03,-36.71,21,-7.71,-44.42,EUR
+doc_007,1,factura,Distribuciones Valdes S.A.,B22733364,FRA 0649/26,2026-03-21,2441.31,21,512.68,2953.99,EUR
+doc_008,1,factura,Industrias Cervantes S.A.,B21643010,FRA 0231/26,2026-03-21,135.0,10,13.5,148.5,EUR
+doc_009,1,albaran,Distribuciones Valdes S.A.,B22733364,FRA 0526/26,2026-01-28,,,,,EUR
+doc_010,1,factura,Industrias Cervantes S.A.,B21643010,FRA 0579/26,2026-01-05,592.2,4,23.69,615.89,EUR
+doc_011,1,factura,Papeleria Orozco S.L.,B83191593,F-2026-0063,2026-07-09,716.88,21,150.54,867.42,EUR
+doc_012,1,factura,Papeleria Orozco S.L.,B83191593,F-2026-0138,2026-06-09,393.06,4,15.72,408.78,EUR
+doc_014,1,factura,Industrias Cervantes S.A.,B21643010,FRA 0182/26,2026-02-03,119.52,21,25.1,144.62,EUR
+doc_018,1,factura,Limpiezas Pontevedra S.L.U.,B86170966,2026/04498,2026-11-01,3976.14,21,834.99,4811.13,EUR

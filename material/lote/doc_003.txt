@@ -1,0 +1,18 @@
+TOTAL: 1098,64
+Base imponible: 950,86
+IVA al 10 por ciento: 47,19
+IVA al 21 por ciento: 100,59
+
+FACTURA
+2026/07132
+Fecha: 08/07/2026
+COMERCIAL PONTEVEDRA S.A.
+CIF B97702229
+C/ Ficticia 12, Bilbao
+
+Facturado a: Farmacia Ficticia Los Almendros
+CIF: B13483722
+
+Material de oficina                  7 x     67,41       471,87
+Limpieza local                       1 x     17,47        17,47
+Licencia software anual              8 x     57,69       461,52

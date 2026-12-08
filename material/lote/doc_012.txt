@@ -1,0 +1,16 @@
+PAPELERIA OROZCO S.L.
+C/ Ficticia 25, Bilbao
+
+CIF: B83191593
+FACTURA
+Numero: F-2026-0138    Fecha: 09-06-2026
+
+Cliente: Farmacia Ficticia Los Almendros
+CIF cliente: B13483722
+------------------------------------------------------------
+Papel termico rollo                  7 x     37,34       261,38
+Material de oficina                  1 x    131,68       13l,68
+------------------------------------------------------------
+BASE IMPONIBLE 393,06
+IVA 4% s/393,06  ......  15,72
+TOTAL FACTURA 408,78 EUR

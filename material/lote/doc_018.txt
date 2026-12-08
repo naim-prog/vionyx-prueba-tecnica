@@ -1,0 +1,19 @@
+TOTAL: 4.811,13
+Base imponible: 3.976,14
+IVA al 21 por ciento: 834,99
+
+FACTURA
+2026/04498
+Fecha: 1 de noviembre de 2026
+LIMPIEZAS PONTEVEDRA S.L.U.
+CIF B86170966
+C/ Ficticia 52, Zaragoza
+
+Facturado a: Farmacia Ficticia Los Almendros
+CIF: B13483722
+
+Etiquetas adhesivas                  6 x    110,01       660,06
+Bolsas dispensacion x500             7 x    137,36       961,52
+Toner negro                         10 x     72,93       729,30
+Mascarillas FFP2 caja 20             7 x    113,62       795,34
+Gasas esteriles 10x10                8 x    103,74       829,92

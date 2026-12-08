@@ -1,0 +1,15 @@
+FACTURA n. A-88664
+Fecha de emision: ##/##/####
+Limpiezas Pontevedra S.A.
+NIF A36982296
+C/ Ficticia 5, Valencia
+
+Destinatario: Oficina Farmaceutica Ejemplo C.B. - NIF B90985771
+
+Paracetamol 1g caja 40               1 x    111,62       111,62
+Servicio mantenimiento mensual       6 x     62,78       376,68
+Paracetamol 1g caja 40              10 x     20,24       202,40
+
+Total base: 690,70
+Cuota IVA (21%): 145,05
+TOTAL A PAGAR: 835,75

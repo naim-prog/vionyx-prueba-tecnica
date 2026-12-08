@@ -1,0 +1,17 @@
+TOTAL: -1277,77
+Base imponible: 1161,61
+IVA al 10 por ciento: 116,16
+
+FACTURA RECTIFICATIVA (ABONO)
+F-2026-0783
+Fecha: 07.02.26
+TRANSPORTES LEDESMA S.A.
+CIF B94499472
+C/ Ficticia 48, Zaragoza
+
+Facturado a: Farmacia Ficticia Los Almendros
+CIF: B13483722
+
+Transporte urgente                   3 x     69,41       208,23
+Bolsas dispensacion x500             4 x     21,12        84,48
+Licencia software anual             10 x     86,89       868,90

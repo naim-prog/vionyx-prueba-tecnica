@@ -1,0 +1,15 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0831/26  16 de julio de 2026
+FACTURA
+Farmacia Ficticia Los Almendro
+B13483722
+= = = = = = = = = = = =
+Toner negro                          1 x     77,37        77,37
+Gel hidroalcoholico 1L               1 x     69,5B        69,58
+Limpieza local                       6 x     18,66       111,96
+Guantes nitrilo caja 100            12 x    l36,46      1637,52
+= = = = = = = = = = = =
+B.I. 1896,43
+IVA 21% 39B,25
+TOTAL 2294,68

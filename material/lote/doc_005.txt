@@ -1,0 +1,16 @@
+FACTURA n. A-96484
+Fecha de emision: 3 de mayo de 2026
+Limpiezas Pontevedra S.A.
+NIF A36782296
+C/ Ficticia 95, Valencia
+
+Destinatario: Farmacia Ficticia Los Almendros - NIF B13483722
+
+Suero fisiologico 500ml              6 x    124,91       749,46
+Gasas esteriles 10x10                7 x     30,99       216,93
+Suero fisiologico 500ml              8 x     98,44       787,52
+Transporte urgente                   3 x     12,93        38,79
+
+Total base: 1.792,70
+Cuota IVA (21%): 376,47
+TOTAL A PAGAR: 2.169,17

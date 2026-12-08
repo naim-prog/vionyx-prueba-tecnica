@@ -1,0 +1,12 @@
+Industrias Cervantes S.A.
+B21643010
+FRA 0231/26  21 de marzo de 2026
+FACTURA
+Farmacia Ficticia Los Almendro
+B13483722
+= = = = = = = = = = = =
+Gel hidroalcoholico 1L               4 x     33,75       135,00
+= = = = = = = = = = = =
+B.I. 135,00
+IVA 10% 13,50
+TOTAL 148,50

@@ -1,0 +1,18 @@
+TOTAL: #######
+Base imponible: 2.836,63
+IVA al 4 por ciento: 113,47
+
+FACTURA
+2026/08604
+Fecha: 18 de enero de 2026
+LIMPIEZAS PONTEVEDRA S.L.U.
+CIF B86170966
+C/ Ficticia 10, Zaragoza
+
+Facturado a: Oficina Farmaceutica Ejemplo C.B.
+CIF: B90985771
+
+Mascarillas FFP2 caja 20            12 x     96,01     1.l52,12
+Bolsas dispensacion x500            11 x    114,44     1.258,84
+Material de oficina                  3 x    118,79       356,37
+Alcohol 96 1L                       11 x      6,30        69,30
