@@ -1,0 +1,37 @@
+issuer: Naím
+
+fields:
+  date:
+    parser: regex
+    regex: '(?i)\b(\d{1,2}[/-]\d{1,2}[/-]\d{4}|\d{1,2}[ \t]+(?:de[ \t]+)?[a-z]+[ \t]+(?:(?:de|del)[ \t]+)?\d{4})\b'
+
+  invoice_number:
+    parser: regex
+    regex: '(?i)\b(FRA[ \t]+\d+/\d+|A-\d+|F-\d+-\d+|\d+/\d+)\b'
+  
+  amount:
+    parser: regex
+    regex: '(?im)^.*\bTOTAL\b\s+[A-Za-z\s]*?([\d.,]+)\s*(?:EUR|\€|USD|\$)*\s*$'
+    type: float
+  
+  tipo_documento:
+    parser: regex
+    regex: '(?i)\b(factura|albarán)\b'
+
+  proveedor:
+    parser: regex
+    regex: '(?im)^[ \t]*([^\r\n]*\b(?:S\.L\.U\.|SLU|S\.A\.|SA|S\.L\.|SL))[ \t]*$'
+
+  cif: 
+    parser: regex
+    regex: '(?i)\b([A-Z][0-9]{8})\b'
+
+keywords:
+  - '(?i)FACTURA'
+
+options:
+  decimal_separator: ","
+  date_formats:
+    - "%d/%m/%Y"
+  languages:
+    - es
