@@ -36,3 +36,11 @@ La cadena de fecha antes de ser _parseada_ para tratarla con la librería `dateu
 Lo sencillo sería utilizar un OCR directamente y si devuelve texto decir que es legible, y al parsear ese texto si faltaran datos entonces decir que no es legible el texto. Dado que no se puede utilzar un OCR tiraremos de visión por computador mediante la librería `OpenCV`.
 
 Mi primera intención es utilizar apertura, cierre, erosión o dilatación para poder aclarar el texto de las manchas que tiene y crear un índice basado en un comentario de Reddit que sugiere una técnica para poder determinar si un texto es legible o no.
+
+Estoy explorando la posibilidad de binarizar la imagen mediante `OpenCV` utilizando binarización adaptativa. Aquellas imágenes borrosas parece ser que se quedan fuera de la binarización con un `c_value` mayor a 20, mientras que los textos legibles siguen quedando legibles.
+
+Este método ha dado bastante buen resultado, pero al hacer pruebas me ha surgido una duda, la imagen `img_012.png` aparece etiquetada como 'legible', pero yo soy incapaz de identificar varias cosas que aparecen ahí. Sin embargo, la imagen `img_013.png` me parece bastante legible pero aparece como 'no legible'. Puede ser debido a que el texto se corta parcialmente en la parte de arriba en esta último imagen y en la anterior el texto aparece al completo.
+
+Tomaré como referencia que para ser legible el texto debe poder leerse, si el texto está completo, ocluido o faltan datos, desde mi punto de vista debería ser el proceso de lectura o _parseado_ de estos datos el que dictamine si estos datos están completos o falta información.
+
+Los resultados deben almacenarse en el fichero `predicciones_img.csv` con las columnas archivo, legible y confianza. Al tratarse de un algoritmo simple de elección mediante visión por computador mi confianza siempre será de 1 o de 100%, puesto que considero que no es la tarea de este proceso la de decidir si el texto está completo, simplemente si este es legible por un OCR sin antes pasar por este.
