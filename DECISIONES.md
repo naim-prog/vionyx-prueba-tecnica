@@ -30,3 +30,9 @@ Lo primero que se hará será revisar cada uno de los documentos para poder ente
 
 
 La cadena de fecha antes de ser _parseada_ para tratarla con la librería `dateutil` se le aplicará un reemplazamiento del nombre del mes por el número que representa (enero -> 1, febrero -> 2, etc).
+
+# Parte 2
+
+Lo sencillo sería utilizar un OCR directamente y si devuelve texto decir que es legible, y al parsear ese texto si faltaran datos entonces decir que no es legible el texto. Dado que no se puede utilzar un OCR tiraremos de visión por computador mediante la librería `OpenCV`.
+
+Mi primera intención es utilizar apertura, cierre, erosión o dilatación para poder aclarar el texto de las manchas que tiene y crear un índice basado en un comentario de Reddit que sugiere una técnica para poder determinar si un texto es legible o no.
