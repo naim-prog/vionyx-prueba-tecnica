@@ -33,13 +33,17 @@ fields:
 
   tipo_iva:
     parser: regex
-    regex: '(?i)\b(?:IVA|VAT).*?([\d.,]+)\s*'
+    regex: '(?im)(?:IVA|VAT)\D+([\d.,]+)\D+(?:[\d.,]+)$'
     type: float
 
   cuota_iva:
     parser: regex
-    regex: '(?im)\b(?:IVA|VAT).*?(-?[\d.,]+)\s*$'
+    regex: '(?im)(?:IVA|VAT)\D+(?:[\d.,]+)\D+([\d.,]+)$'
     type: float
+
+  tipo_documento:
+    parser: regex
+    regex: '(?i)\b(factura|albar[aá]n|abono)'
 
 keywords:
   - '(?im)(factura|albaran|invoice|abono)'
