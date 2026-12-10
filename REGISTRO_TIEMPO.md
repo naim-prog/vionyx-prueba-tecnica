@@ -34,3 +34,10 @@ Utilizando metodos como apertura o cierre de OpenCV puede resultar en una mejora
 
 Con la aplicación de cierre se eliminan las manchas negras microscópicas, pero siguen apareciendo varios problemas. Y es que a la hora de detectar la media de las filas de píxeles hay imágenes no legibles que resultan con un índice mayor de color negro que aquellas imágenes no legibles. Tendré que buscar otro índice para poder ayudarme de ello o cambiar parámetros para mejorar el modelado de la "legibilidad" sin ningún OCR.
 
+## 12:50 -> 13:50
+
+Exploración de la binarización adaptativa, consultar documentación de OpenCV y revisión de métodos utilizados en mi TFG de visión por computador.
+
+Revisión del fichero `etiquetas_dev_img.csv` para poder identificar posibles causas de falsos positivos y falsos negativos en mi identificador de texto legible.
+
+Pipeline de ejecución para la creación del archivo `predicciones_img.csv`.
