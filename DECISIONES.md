@@ -31,6 +31,14 @@ Lo primero que se hará será revisar cada uno de los documentos para poder ente
 
 La cadena de fecha antes de ser _parseada_ para tratarla con la librería `dateutil` se le aplicará un reemplazamiento del nombre del mes por el número que representa (enero -> 1, febrero -> 2, etc).
 
+## Errores / restricciones
+
+1. El fichero `avisos.csv` no se entregará por motivos de tiempo y desconocimiento de la librería utilizada.
+
+2. En caso de no encontrarse en el texto del documento uno de los campos: 'fecha', 'cantidad total', 'numero de factura', automáticamente todos los campos quedarán vacíos. Es un impedimento de la librería utilizada y desconozco como cambiar el comportamiento.
+
+3. Existen expresiones regulares de la plantilla de facturas que son ineficientes o no reconocen con exactitud los casos y existen falsos positivos y falsos negativos.
+
 # Parte 2
 
 Lo sencillo sería utilizar un OCR directamente y si devuelve texto decir que es legible, y al parsear ese texto si faltaran datos entonces decir que no es legible el texto. Dado que no se puede utilzar un OCR tiraremos de visión por computador mediante la librería `OpenCV`.
@@ -44,3 +52,7 @@ Este método ha dado bastante buen resultado, pero al hacer pruebas me ha surgid
 Tomaré como referencia que para ser legible el texto debe poder leerse, si el texto está completo, ocluido o faltan datos, desde mi punto de vista debería ser el proceso de lectura o _parseado_ de estos datos el que dictamine si estos datos están completos o falta información.
 
 Los resultados deben almacenarse en el fichero `predicciones_img.csv` con las columnas archivo, legible y confianza. Al tratarse de un algoritmo simple de elección mediante visión por computador mi confianza siempre será de 1 o de 100%, puesto que considero que no es la tarea de este proceso la de decidir si el texto está completo, simplemente si este es legible por un OCR sin antes pasar por este.
+
+## Errores / restricciones
+
+1. El model utilizado no genera un porcentaje o ratio de confianza, con lo cual la confianza del modelo siempre es máxima.
